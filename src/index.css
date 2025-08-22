@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    /* TasteHub Restaurant Design System - Elegant & Luxurious */
+    
+    /* Core Colors - Warm & Sophisticated */
+    --background: 36 46% 97%;  /* Warm cream */
+    --foreground: 25 25% 12%;  /* Rich dark brown */
+
+    --card: 36 46% 98%;
+    --card-foreground: 25 25% 12%;
+
+    --popover: 36 46% 98%;
+    --popover-foreground: 25 25% 12%;
+
+    /* Primary - Elegant Gold */
+    --primary: 45 85% 35%;  /* Rich gold */
+    --primary-foreground: 36 46% 98%;
+    --primary-hover: 45 85% 30%;
+
+    /* Secondary - Warm Brown */
+    --secondary: 25 35% 85%;  /* Light warm brown */
+    --secondary-foreground: 25 25% 15%;
+
+    /* Accent - Deep Gold */
+    --accent: 42 87% 25%;  /* Deep gold accent */
+    --accent-foreground: 36 46% 98%;
+
+    --muted: 36 30% 90%;
+    --muted-foreground: 25 15% 50%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 36 46% 98%;
+
+    --border: 36 25% 88%;
+    --input: 36 25% 90%;
+    --ring: 45 85% 35%;
+
+    /* Restaurant-specific Design Tokens */
+    --hero-gradient: linear-gradient(135deg, hsl(45 85% 35%) 0%, hsl(42 87% 25%) 100%);
+    --subtle-gradient: linear-gradient(180deg, hsl(36 46% 98%) 0%, hsl(36 30% 95%) 100%);
+    --food-shadow: 0 10px 40px -10px hsl(25 25% 12% / 0.2);
+    --elegant-shadow: 0 4px 20px -4px hsl(45 85% 35% / 0.3);
+    --card-shadow: 0 8px 30px -8px hsl(25 25% 12% / 0.15);
+    
+    /* Typography Hierarchy */
+    --heading-primary: 2.5rem;
+    --heading-secondary: 2rem;
+    --heading-tertiary: 1.5rem;
+    
+    /* Font Families */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+    
+    /* Animation Curves */
+    --smooth-curve: cubic-bezier(0.4, 0, 0.2, 1);
+    --bounce-curve: cubic-bezier(0.68, -0.55, 0.265, 1.55);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* TasteHub Dark Mode - Sophisticated & Warm */
+    --background: 25 25% 8%;  /* Dark brown */
+    --foreground: 36 46% 95%; /* Light cream */
+
+    --card: 25 25% 10%;
+    --card-foreground: 36 46% 95%;
+
+    --popover: 25 25% 10%;
+    --popover-foreground: 36 46% 95%;
+
+    /* Primary - Elegant Gold (same in dark) */
+    --primary: 45 85% 35%;
+    --primary-foreground: 25 25% 8%;
+    --primary-hover: 45 85% 40%;
+
+    /* Secondary - Darker Warm Brown */
+    --secondary: 25 15% 20%;
+    --secondary-foreground: 36 46% 90%;
+
+    /* Accent - Brighter Gold for dark mode */
+    --accent: 45 85% 40%;
+    --accent-foreground: 25 25% 8%;
+
+    --muted: 25 15% 15%;
+    --muted-foreground: 36 20% 70%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 36 46% 98%;
+
+    --border: 25 15% 20%;
+    --input: 25 15% 18%;
+    --ring: 45 85% 35%;
+
+    /* Update gradients for dark mode */
+    --hero-gradient: linear-gradient(135deg, hsl(45 85% 35%) 0%, hsl(42 87% 30%) 100%);
+    --subtle-gradient: linear-gradient(180deg, hsl(25 25% 8%) 0%, hsl(25 15% 12%) 100%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
